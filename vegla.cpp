@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+
+const int  kopjetGjithsej =3;
+int kopjetELira = kopjetGjithsej;
+void shfaqLibrin(){
+    cout<<"Libri : Princi i vogel"<<endl;
+    cout <<"Kopjet e lira : "<<kopjetELira<<endl;
+}
