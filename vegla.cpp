@@ -1,7 +1,9 @@
 #include <iostream>
 using namespace std;
 
-int main() {
-    cout << "Hello GitHub!" << endl;
-    return 0;
+const int  kopjetGjithsej =3;
+int kopjetELira = kopjetGjithsej;
+void shfaqLibrin(){
+    cout<<"Libri : Princi i vogel"<<endl;
+    cout <<"Kopjet e lira : "<<kopjetELira<<endl;
 }
