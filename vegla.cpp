@@ -19,20 +19,9 @@ void huazoLibrin()
         cout << " Nuk ka kopje te lira." << endl;
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
 void shfaqRaportin()
-{int kopjetEHuazuara = kopjetGjithsej - kopjetELira;
+{
+    int kopjetEHuazuara = kopjetGjithsej - kopjetELira;
 cout << "Kopje gjithsej: " << kopjetGjithsej << endl;
 cout << " Kopje te lira: " << kopjetELira << endl;
 cout << "Kopje te huazuar: " << kopjetEHuazuara << endl;
