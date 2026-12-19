@@ -22,7 +22,9 @@ void huazoLibrin()
 void shfaqRaportin()
 {
     int kopjetEHuazuara = kopjetGjithsej - kopjetELira;
-cout << "Kopje gjithsej: " << kopjetGjithsej << endl;
-cout << " Kopje te lira: " << kopjetELira << endl;
-cout << "Kopje te huazuar: " << kopjetEHuazuara << endl;
+    
+    cout << "Kopje gjithsej: " << kopjetGjithsej << endl;
+    cout << " Kopje te lira: " << kopjetELira << endl;
+    cout << "Kopje te huazuar: " << kopjetEHuazuara << endl;
+
 } 
