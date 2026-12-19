@@ -19,3 +19,16 @@ void huazoLibrin()
         cout << " Nuk ka kopje te lira." << endl;
     }
 }
+void ktheLibrin() {
+	if (kopjetElirea < kopjetGjithsej)
+	{
+		kopjetElira = kopjetElirea + 1;
+		cout << "Libri u kthye." << endl;
+	}
+	else
+
+
+	{
+		cout << "Nuk ka kopje te huazuara." << endl;
+	}
+}
