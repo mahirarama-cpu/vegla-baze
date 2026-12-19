@@ -22,7 +22,7 @@ void huazoLibrin()
 void ktheLibrin() {
 	if (kopjetElirea < kopjetGjithsej)
 	{
-		kopjetElira = kopjetElirea + 1;
+		kopjetElirea = kopjetElirea + 1;
 		cout << "Libri u kthye." << endl;
 	}
 	else
