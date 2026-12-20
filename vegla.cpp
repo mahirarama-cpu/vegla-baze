@@ -32,3 +32,12 @@ void ktheLibrin() {
 		cout << "Nuk ka kopje te huazuara." << endl;
 	}
 }
+void shfaqRaportin()
+{
+	int kopjetEHuazuara = kopjetGjithsej - kopjetELira;
+
+	cout << "Kopje gjithsej: " << kopjetGjithsej << endl;
+	cout << "Kopje te lira: " << kopjetELira << endl;
+	cout << "Kopje te huazuara: " << kopjetEHuazuara << endl;
+
+}
