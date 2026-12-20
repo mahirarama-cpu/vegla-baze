@@ -28,3 +28,25 @@ void shfaqRaportin()
     cout << "Kopje te huazuar: " << kopjetEHuazuara << endl;
 
 } 
+void ktheLibrin() {
+	if (kopjetElira < kopjetGjithsej)
+	{
+		kopjetElira = kopjetElira + 1;
+		cout << "Libri u kthye." << endl;
+	}
+	else
+
+
+	{
+		cout << "Nuk ka kopje te huazuara." << endl;
+	}
+}
+void shfaqRaportin()
+{
+	int kopjetEHuazuara = kopjetGjithsej - kopjetELira;
+
+	cout << "Kopje gjithsej: " << kopjetGjithsej << endl;
+	cout << "Kopje te lira: " << kopjetELira << endl;
+	cout << "Kopje te huazuara: " << kopjetEHuazuara << endl;
+
+}
