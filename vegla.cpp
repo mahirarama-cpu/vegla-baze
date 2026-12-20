@@ -7,6 +7,7 @@ void shfaqLibrin(){
     cout<<"Libri : Princi i vogel"<<endl;
     cout <<"Kopjet e lira : "<<kopjetELira<<endl;
 }
+<<<<<<< HEAD
 int main()
 {int zgjedhja;
 do {
@@ -42,3 +43,5 @@ else if (zgjedhja !=0) {
 return 0;
 }
 
+=======
+>>>>>>> 66c953c02be0345439221f5dc7a59fb9fe7aadce
